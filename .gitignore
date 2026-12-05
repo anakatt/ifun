@@ -1,0 +1,5 @@
+SecureROM*
+*.lock
+*.lock~
+**/tmp*.ps
+.DS_Store
